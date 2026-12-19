@@ -12,4 +12,6 @@ jobs:
           ip route
 
       - name: Ping busybox
+        env:
+          SSH_PASSWORD: ${{ secrets.VM }}
         run: ping -c 3 -W 2 172.17.0.3
