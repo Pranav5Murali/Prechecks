@@ -1,0 +1,5 @@
+- name: Verify secret is present (masked)
+  env:
+    SSH_PASSWORD: ${{ secrets.VM }}
+  run: |
+    if [ -n "$SSH_PASSWORD" ]; then echo "secret OK"; else echo "secret EMPTY"; fi
