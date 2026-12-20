@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 echo "=== Runner network context ==="
-hostname -I
-ip route
+whoami
+uname -a
 
 echo
 echo "=== Ping busybox ==="
