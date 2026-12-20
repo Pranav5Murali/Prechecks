@@ -1,18 +1,8 @@
-name: Ping destination Container
-
-
 on: workflow_dispatch
 
-
 jobs:
-  ping:
+  check-connectivity:
     runs-on: self-hosted
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-
-      - name: Run ping-container script
-        env:
-          SSH_PASSWORD: ${{ secrets.VM }}
-        run: bash ./scripts/ping-container.sh
+      - uses: actions/checkout@v4
+      - run: bash ./scripts/ping-container.sh
