@@ -15,4 +15,4 @@ jobs:
       - name: Run ping-container script
         env:
           SSH_PASSWORD: ${{ secrets.VM }}
-        run: ./scripts/ping-container.sh
+        run: bash ./scripts/ping-container.sh
