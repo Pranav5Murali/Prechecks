@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
+
 echo "=== Runner network context ==="
-whoami
-uname -a
+a1=$(whoami)
+a2=$(uname -a)
+echo "User: $a1"
+echo "Kernel: $a2"
 
 echo
 echo "=== Ping busybox ==="
