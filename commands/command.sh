@@ -27,5 +27,5 @@ docker network ls
 
 #Running the docker containers on the bridge network
 
-docker run -dit --name git-runner --network busybox db1af0ae6a66
-docker run -dit --name busybox-container --network busybox c6348fa86ba0 sh
+docker run -dit --name git-runner --network 88343c244e00 db1af0ae6a66
+docker run -dit --name busybox-container --network 88343c244e00 c6348fa86ba0
