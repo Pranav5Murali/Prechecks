@@ -14,7 +14,7 @@ fi
 echo
 echo "=== Checking HTTP connectivity ==="
 
-response=$(curl -sf http://py-container:8000)
+response=$(curl -sf http://py-container)
 status=$?
 
 if [ "$status" -eq 0 ] && [ -n "$response" ]; then
