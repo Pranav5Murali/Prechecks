@@ -1,8 +1,15 @@
-on: workflow_dispatch
+name: Container Connectivity Check
+
+on:
+  workflow_dispatch:
 
 jobs:
   check-connectivity:
     runs-on: self-hosted
+
     steps:
       - uses: actions/checkout@v4
-      - run: bash ./scripts/nginx_check.sh
+
+      - name: Execute connectivity check inside Nginx
+        run: |
+          docker exec -i nginx-web sh -s < ./scripts/nginx_check.sh
