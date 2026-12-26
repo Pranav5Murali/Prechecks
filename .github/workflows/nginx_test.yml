@@ -9,4 +9,4 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      -run: docker exec -i nginx-web sh -s < ./scripts/nginx_check.sh
+      - run: docker exec -i nginx-web sh -s < ./scripts/nginx_check.sh
