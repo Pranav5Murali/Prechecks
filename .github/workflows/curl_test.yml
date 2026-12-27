@@ -9,4 +9,4 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
-      - run: docker exec -i apache-container bash -s < ./scripts/curl_check.sh
+      - run: docker exec -i unix-container bash -s < ./scripts/curl_check.sh
