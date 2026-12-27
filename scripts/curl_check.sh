@@ -1,7 +1,7 @@
 #!/bin/bash
 
 echo "=== Ping the container from Nginx ==="
-ping -c 2 -W 1 py-container
+ping -c 2 -W 1 apache-container
 
 status=$?
 
